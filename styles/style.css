@@ -209,16 +209,6 @@
 }
 
 @media (width >= 768px) {
-  .page {
-    --page-padding: 20px;
-    --section-gap: 80px;
-  }
-
-  .header,
-  .footer {
-    min-block-size: 668px;
-  }
-
   .page__title {
     font-size: clamp(7.5rem, 0.5625rem + 14.4531vw, 9.8125rem);
   }
@@ -237,16 +227,11 @@
 
   .section-reasons,
   .section-advice {
-    grid-template-columns: repeat(3, 1fr);
-  }
-
-  .section-reasons .section__articles,
-  .section-advice .section__articles {
-    grid-column: span 2;
+    grid-template-columns: 1fr 2fr;
   }
 
   .section-obstacles .section__title {
-    inline-size: calc((100% - 40px) / 3);
+    inline-size: calc((100% - 20px) / 3);
   }
 
   .gallery,
@@ -276,6 +261,28 @@
 }
 
 @media (width >= 1024px) {
+  .section-reasons,
+  .section-advice {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .section-reasons .section__articles,
+  .section-advice .section__articles {
+    grid-column: span 2;
+  }
+
+  .section-obstacles .section__title {
+    inline-size: calc((100% - 40px) / 3);
+  }
+
+  .header__title {
+    text-shadow: 4px 4px 0 var(--desktop-title-shadow);
+  }
+
+  .footer__title {
+    text-shadow: 2px 2px 0 var(--desktop-title-shadow);
+  }
+
   .header__theme-menu {
     align-self: start;
     justify-self: center;

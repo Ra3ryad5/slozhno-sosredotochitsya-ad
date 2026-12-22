@@ -9,8 +9,16 @@
   --decor-text-color: #000028;
   --button-hover-color: rgb(255 0 112 / 40%);
   --record-display: flex;
+  --desktop-title-shadow: #ff0070;
   --font-family: 'IBM Plex mono', monospace;
   --font-size: 18px;
   --page-padding: 10px;
   --section-gap: 50px;
+}
+
+@media (width >= 768px) {
+  :root {
+    --page-padding: 20px;
+    --section-gap: 80px;
+  }
 }
